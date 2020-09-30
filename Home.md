@@ -1,4 +1,4 @@
-**DevSecOps **
+**DevSecOps**
 
 DevSecOps significa pensar em infraestrutura e segurança de aplicativos desde o início do build. Isso também está ligado diretamente a automatizar algumas portas de segurança, evitando que o fluxo de trabalho do DevOps entre em declínio.
 
